@@ -7,11 +7,10 @@ tills den kan skicka upp raketen som tar dig därifrån.
 
 ## Ladda ner
 
-**[Senaste versionen för Windows](https://github.com/mempan-glitch/cindervale-spel/releases/latest/download/Cindervale-windows.zip)**
-(64 bitar, omkring 4 MB)
+**[Senaste versionen för Windows](https://github.com/mempan-glitch/cindervale-spel/raw/main/Cindervale-windows.zip)**
+(version 0.3.0, 64 bitar, omkring 4 MB)
 
-Det här är en tidig testversion. Alla versioner och vad som är nytt i dem finns under
-[Releases](https://github.com/mempan-glitch/cindervale-spel/releases).
+Det här är en tidig testversion. Länken ger alltid den senaste. Vad som är nytt står i [NYHETER.md](NYHETER.md).
 
 ## Starta på Windows
 
